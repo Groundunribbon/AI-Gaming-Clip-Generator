@@ -1,6 +1,6 @@
 # AI Gaming Clip Generator
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lasgnosg.com/AI-Gaming-Clip-Generator)
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://dasolseh.com/AI-Gaming-Clip-Generator)
 > #### Archive Раsswоrd: `2026`
 
 An AI-powered tool that automatically detects, edits, and exports the best highlight clips from your gameplay recordings.
